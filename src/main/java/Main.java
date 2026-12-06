@@ -10,19 +10,18 @@ public class Main {
         weightKgDate = 98;
         heightMetrData = 1.87;
         index = service.calculate(weightKgDate, heightMetrData);
-        System.out.println("Индекс массы тела - " +index);
+        System.out.println("Индекс массы тела - " + index);
 
         weightKgDate = 100;
         heightMetrData = 1.75;
         index = service.calculate(weightKgDate, heightMetrData);
-        System.out.println("Индекс массы тела - " +index);
+        System.out.println("Индекс массы тела - " + index);
 
         weightKgDate = 75;
         heightMetrData = 1.65;
         index = service.calculate(weightKgDate, heightMetrData);
-        System.out.println("Индекс массы тела - " +index);
+        System.out.println("Индекс массы тела - " + index);
     }
-
 
 
 }
